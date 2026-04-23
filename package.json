@@ -1,0 +1,42 @@
+{
+  "name": "tripare-task",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "start:worker": "node dist/temporal/worker.js",
+    "dev": "ts-node src/server.ts",
+    "dev:worker": "ts-node src/temporal/worker.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShivamAgarwal-code/Tripare-Task.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ShivamAgarwal-code/Tripare-Task/issues"
+  },
+  "homepage": "https://github.com/ShivamAgarwal-code/Tripare-Task#readme",
+  "dependencies": {
+    "@temporalio/activity": "^1.16.1",
+    "@temporalio/client": "^1.16.1",
+    "@temporalio/worker": "^1.16.1",
+    "@temporalio/workflow": "^1.16.1",
+    "axios": "^1.15.2",
+    "express": "^5.2.1",
+    "ioredis": "^5.10.1",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0",
+    "@types/uuid": "^10.0.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
